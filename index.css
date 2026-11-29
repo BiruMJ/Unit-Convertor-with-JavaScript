@@ -79,7 +79,7 @@ input::-webkit-inner-spin-button {
     border-radius: 8px;
     border: none;
     /* background-color: light-dark(#F9FAFB , #D1D5DB); */
-    background-color: #059669;
+    background-color: orange;
     cursor: pointer;
     color: #F3F4F6;
     font-weight: 600;
